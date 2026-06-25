@@ -1,43 +1,36 @@
-# HydroSence
-🚀 HydroSense — AI-Generated Complete  Brand Package for Smart Water Bottle.  Created using Generative AI tools  including Claude, Canva AI &amp; Suno AI.
 # 💧 HydroSense — Smart Water Bottle Brand
 
 ## 🏆 About This Project
-This complete brand package was created 
-using Generative AI tools for the 
-Tech Olympics Competition at 
-Aptech Learning — Season 04.
+Complete brand package created using 
+Generative AI tools for Tech Olympics 
+Competition at Aptech Learning Season 04.
 
 ## 🤖 AI Tools Used
 - Claude AI → Brand Strategy & Content
 - Canva AI → Logo, Visuals & Video
 - Suno AI → Brand Jingle & Anthem
 
-## 📁 Brand Package Includes
-
-### 🎨 Brand Identity
+## 💧 Brand Identity
 - Brand Name: HydroSense
-- Mission: Empowering healthy hydration
-- Vision: A hydrated world
 - Slogan: Drink Smart. Live Better.
-- Tagline: Your Hydration. 
-          Intelligently Tracked.
+- Tagline: Your Hydration. Intelligently Tracked.
+- Mission: Empowering healthy hydration for all
+- Vision: A world where everyone stays hydrated
 
-### 📄 Marketing Materials
+## 📁 Brand Package
 - ✅ Logo
-- ✅ Business Card (2 sides)
+- ✅ Business Card
 - ✅ Marketing Flyer
 - ✅ Marketing Poster
 - ✅ Social Media Post
 - ✅ Pamphlet
-
-### 🎬 Media Content
-- ✅ Brand Jingle (MP3)
-- ✅ Promo Video (MP4)
 - ✅ Brand Mascot
+- ✅ Brand Jingle MP3
+- ✅ Promo Video MP4
+- ✅ Brand Identity Document
 
-## 🎯 Competition
+## 🎯 Competition Details
 - Event: Innovate with Generative AI
 - Organized by: Aptech Learning
-- Category: Tech Olympics Season 04
+- Season: Tech Olympics 04
 - Date: 30 June 2026
